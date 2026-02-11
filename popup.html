@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browsing Time Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⏱️ Browsing Time Tracker</h1>
+      <div class="date" id="currentDate"></div>
+    </header>
+    
+    <div class="stats-summary">
+      <div class="stat-card">
+        <div class="stat-value" id="totalSites">0</div>
+        <div class="stat-label">Sites</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="totalTime">0h 0m</div>
+        <div class="stat-label">Total Time</div>
+      </div>
+    </div>
+    
+    <div class="status-bar" id="statusBar">
+      <span id="statusText">✅ Tracking active</span>
+    </div>
+    
+    <div class="chart-container">
+      <canvas id="timeChart"></canvas>
+    </div>
+    
+    <div class="sites-list" id="sitesList">
+      <!-- Sites will be populated here -->
+    </div>
+    
+    <div class="actions">
+      <button id="exportBtn" class="btn btn-primary">
+        📊 Export CSV
+      </button>
+      <button id="resetBtn" class="btn btn-secondary">
+        🗑️ Reset
+      </button>
+    </div>
+  </div>
+  
+  <script src="chart.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
